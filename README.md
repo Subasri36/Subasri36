@@ -2,7 +2,7 @@
 
 # Hey there! 👋 I'm Subasri S
 
-<img src="./subasri-profile.jpeg" width="180" alt="Subasri Profile Photo">
+
 
 ### Cybersecurity Enthusiast | BE Computer Science & Engineering Student
 
